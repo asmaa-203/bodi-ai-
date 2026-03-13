@@ -1,0 +1,39 @@
+body {
+   
+    overflow: hidden;
+    background: linear-gradient(to  right,rgb(60, 211, 252),rgb(252, 22, 164));
+}
+
+
+
+.bubble {
+    font-size: 100px;
+    bottom: -40px;
+    animation: up 5s infinite;
+     position: absolute;
+}
+
+
+
+
+
+
+.bubble:nth-child(1) { left: 20%; animation-duration: 4s; }
+.bubble:nth-child(2) { left: 50%; animation-duration: 6s; }
+.bubble:nth-child(3) { left: 80%; animation-duration: 5s; }
+
+
+ 
+
+
+@keyframes up {
+    from { bottom: -40px; }
+    to   { bottom: 110%; }
+}
+h1{
+    text-align: center;
+    color: antiquewhite;
+}
+
+
+
